@@ -2,7 +2,7 @@
 // API Client — Google Apps Script Backend
 // ============================================================
 
-var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxRwxGGW3fxIB0rKRIU2zh9lEo_yUTVEcW6cWAqMF4YYJBvu0YxCXfy6mUbj8ihTyaRXQ/exec';
+var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwFOg0p16xQ0k_aWCKV-B5O__JgnIXd2hz9EX_a5WysVEPUIVyVeEBknFp-9Rn9VB7exw/exec';
 
 function callAPI(fnName) {
   var args = Array.prototype.slice.call(arguments, 1);
